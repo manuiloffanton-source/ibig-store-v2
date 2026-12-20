@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e1e5ff">
+  <title>iBig Store — Улан-Удэ</title>
+  <link rel="icon" href="/ibig.svg">
+  <link rel="preload" as="image" href="/glass.webp">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body id="top">
+  <!-- Silhouettes in a 240-unit reference square. Clip the fitted image, not its cell. -->
+  <svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true">
+    <defs>
+      <clipPath id="mobile-tide" clipPathUnits="objectBoundingBox">
+        <path transform="scale(1 .45454545)" d="M-.2 .86 C.76 .75 .24 .25 1.2 .14 V2.2 H-.2Z"/>
+      </clipPath>
+      <clipPath id="watch-cut" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.004166667)" clip-rule="evenodd" d="M37 45 Q46 43 50 32 L63 21 79 11 109 7 162 1 Q179 1 190 13 Q208 13 203 27 Q220 62 218 105 Q233 113 223 124 L218 126 Q216 189 186 220 Q175 239 145 239 L83 234 64 227 46 201 Q14 192 14 160 V89 Q14 49 37 45Z M112 43 Q121 53 127 77 Q145 101 127 118 L134 123 V157 Q134 165 126 169 L119 193 111 201 127 215 Q144 207 153 126 Q158 91 135 44 L123 31Z"/>
+      </clipPath>
+      <clipPath id="pods-cut" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.004166667)" d="M32 125 H59 C28 120 22 78 54 65 Q57 48 73 48 Q89 48 100 63 H133 Q123 48 144 34 Q166 16 180 33 Q194 49 171 64 C218 64 220 121 180 125 H207 V176 Q207 215 167 215 H76 Q32 215 32 175Z"/>
+      </clipPath>
+      <clipPath id="max-cut" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.004166667)" clip-rule="evenodd" d="M20 118 L26 72 Q17 63 25 51 Q42 23 69 30 Q80 26 94 30 Q106 27 119 31 L140 32 Q158 30 170 34 Q184 27 201 36 Q225 52 214 69 Q223 94 220 125 Q244 127 236 159 C229 196 203 218 166 211 L142 211 115 211 91 211 64 207 C24 215 8 190 4 149 Q1 128 20 118Z M29 116 L43 116 51 73 47 67 34 74Z M53 116 H68 L75 72 71 67 59 74Z M77 117 H91 L99 73 94 68 84 74Z M101 116 H115 L121 74 113 72 108 72Z M124 115 L139 117 132 73 125 76Z M149 116 L164 117 154 72 145 66 137 72Z M173 126 Q177 119 188 118 L181 73 166 62 160 66 Q171 86 173 126Z M198 122 L213 124 206 74 190 65 Q198 96 198 122Z"/>
+      </clipPath>
+      <clipPath id="dyson-cut" clipPathUnits="objectBoundingBox">
+        <path transform="scale(.004166667)" d="M56 65 A26 26 0 1 1 81 65 V184 L73 188 70 215 68 224 66 215 63 188 56 184Z"/>
+      </clipPath>
+    </defs>
+  </svg>
+  <div class="backdrop" aria-hidden="true"><div id="background"></div></div>
+  <div class="story">
+  <main>
+    <header>
+      <img class="brand" src="/ibig.svg" alt="iBig Store">
+      <nav aria-label="Основное меню">
+        <a href="https://ibig-store.ru/cart_items" aria-label="Корзина" aria-haspopup="dialog" data-panel="cart"><svg viewBox="0 0 24 24"><path d="M5 7h14l1.5 12q.3 2.5-2 2.5h-13Q3.2 21.5 3.5 19ZM8 9V6a4 4 0 0 1 8 0v3"/></svg></a>
+        <button data-panel="menu" aria-label="Меню" aria-haspopup="dialog"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+      </nav>
+    </header>
+    <div class="art" aria-hidden="true"><img src="/glass.webp" alt="" fetchpriority="high"><i class="glint"></i></div>
+    <div class="silk" aria-hidden="true"><div></div><div></div></div>
+    <h1><span>Всё начинается</span> <br><span>с касания.</span></h1>
+    <div class="actions">
+      <button class="catalog" data-panel="catalog">Открыть каталог<svg viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></svg></button>
+      <div class="links">
+        <a href="https://ibig-store.ru/collection/trade-in">Trade-in</a>
+        <a href="https://ibig-store.ru/page/kontakty-1">Магазины</a>
+      </div>
+    </div>
+    <svg class="tide" aria-hidden="true" viewBox="0 0 1 1" preserveAspectRatio="none">
+      <defs>
+        <clipPath id="trade-reveal" clipPathUnits="objectBoundingBox">
+          <path id="shore" d="M0 2H1V3H0Z"/>
+        </clipPath>
+        <filter id="tide-soft" filterUnits="userSpaceOnUse" x="-.2" y="-.2" width="1.4" height="1.4">
+          <feGaussianBlur stdDeviation=".055 .035"/>
+        </filter>
+        <filter id="tide-glass" filterUnits="userSpaceOnUse" x="-.2" y="-.2" width="1.4" height="1.4">
+          <feGaussianBlur stdDeviation=".013 .008"/>
+        </filter>
+        <linearGradient id="prism" gradientUnits="userSpaceOnUse" x1="0" x2="1" y1="0" y2="0">
+          <stop stop-color="#8571ff"/>
+          <stop offset=".26" stop-color="#d5cdff"/>
+          <stop offset=".44" stop-color="#91dfff"/>
+          <stop offset=".71" stop-color="#fbfaff"/>
+          <stop offset="1" stop-color="#9887ff"/>
+        </linearGradient>
+      </defs>
+      <path filter="url(#tide-soft)" opacity=".72" fill="url(#prism)"/>
+      <path filter="url(#tide-glass)" fill="url(#prism)" opacity=".6"/>
+      <path opacity=".85" fill="url(#prism)"/>
+    </svg>
+  </main>
+  <section class="hits" aria-labelledby="hits-title">
+    <h2 id="hits-title"><span>Хиты</span> <span>и</span> <span>акции</span></h2>
+    <div class="products">
+        <a class="product iphone" href="https://ibig-store.ru/collection/iphone-17-pro/product/iphone-17-pro-256-gb-glubokiy-siniy-deep-blue-bez-rustore">
+          <div class="visual"><img src="/hits/iphone.webp" alt="" decoding="async"></div>
+          <span>iPhone 17 Pro</span>
+        </a>
+        <a class="product max" href="https://ibig-store.ru/collection/airpods-max/product/besprovodnye-naushniki-airpods-max-2024-midnight">
+          <div class="visual"><img src="/hits/max.webp" alt="" decoding="async"></div>
+          <span>AirPods Max</span>
+        </a>
+        <a class="product mac" href="https://ibig-store.ru/collection/macbook/product/macbook-air-13-m4-10-core-gpu-8-16gb-256gb">
+          <div class="visual"><img src="/hits/mac.webp" alt="" decoding="async"></div>
+          <span>MacBook Air</span>
+        </a>
+        <a class="product watch" href="https://ibig-store.ru/collection/watch-ultra-3/product/watch-ultra-3-49mm-natural-nitanium-2025">
+          <div class="visual"><img src="/hits/watch.webp" alt="" decoding="async"></div>
+          <span>Watch Ultra 3</span>
+        </a>
+        <a class="product pods" href="https://ibig-store.ru/collection/airpods-pro/product/besprovodnye-naushniki-airpods-pro-3-s-zaryadnym-futlyarom-magsafe-usb-c-2025">
+          <div class="visual"><img src="/hits/pods.webp" alt="" decoding="async"></div>
+          <span>AirPods Pro 3</span>
+        </a>
+        <a class="product dyson" href="https://ibig-store.ru/collection/feny-dyson/product/yson-supersonic-nural-hair-dryer-hd16">
+          <div class="visual"><img src="/hits/dyson.webp" alt="" decoding="async"></div>
+          <span>Dyson HD16</span>
+        </a>
+    </div>
+  </section>
+  <section class="trade" aria-labelledby="trade-title">
+    <img class="trade-photo" src="/trade-in.webp" width="1254" height="1254" decoding="async" fetchpriority="low" alt="">
+    <h2 id="trade-title">Trade-in</h2>
+    <div class="trade-copy">
+      <p>Сдайте свой iPhone в зачёт<br>покупки нового.</p>
+      <a href="https://ibig-store.ru/collection/trade-in">Узнать условия</a>
+    </div>
+  </section>
+  </div>
+  <footer class="store">
+    <section class="feedback" aria-label="Отзывы">
+      <div class="feedback-row">
+        <a href="https://2gis.ru/ulanude/firm/70000001032770295/tab/reviews" aria-label="2ГИС — отзывы об iBig Store">2ГИС</a>
+        <div class="signature" role="img" aria-label="iBig Store"></div>
+      </div>
+      <div class="reviews" id="reviews" tabindex="0" role="region" aria-label="Выдержки из отзывов в 2ГИС">
+        <div class="quotes">
+          <figure><blockquote>«Хорошие специалисты, за айфоном только сюда.»</blockquote><figcaption>Елена Цыренжапова</figcaption></figure>
+          <figure><blockquote>«Брал наушники, все профессионально и в срок.»</blockquote><figcaption>Руслан Ташметов</figcaption></figure>
+          <figure><blockquote>«Отличный магазин. Вежливые продавцы.»</blockquote><figcaption>Станислав Трифонов</figcaption></figure>
+          <figure><blockquote>«…быстро и без лишних нервов поменяли устройство.»</blockquote><figcaption>Ксения Плеханова</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <div class="business">
+      <address>
+        <a class="phone" href="tel:+73012367367">+7 (3012) 367-367</a>
+        <a class="location" href="https://2gis.ru/ulanude/firm/70000001032770295">
+          <span>Улан-Удэ, Балтахинова, 15<small>КТК Galaxy, 3 этаж, бутик 332</small><small>Ежедневно 10:00 — 20:00</small></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+        </a>
+        <a class="location" href="https://trc-forum.ru/sxema-trcz/floor3.html">
+          <span>Улан-Удэ, Ленина, 39<small>ТРЦ «Форум», 3 этаж, напротив «Углей»</small><small>Ежедневно 10:00 — 22:00</small></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+        </a>
+      </address>
+    </div>
+    <div class="channels">
+      <a href="https://t.me/ibig_bot">Telegram</a>
+      <a href="https://vk.com/ibigstore03">ВКонтакте</a>
+      <a href="mailto:applebig-work@inbox.ru">Почта</a>
+      <a class="up" href="#top" aria-label="Наверх"><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+  <dialog aria-labelledby="heading">
+    <div class="drawer">
+    <div class="bar"><h2 id="heading"></h2><button aria-label="Закрыть" id="close"><svg viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></svg></button></div>
+    <form action="https://ibig-store.ru/search" hidden>
+      <input type="search" name="q" placeholder="Поиск товаров" aria-label="Поиск товаров" required>
+      <button>Найти</button>
+    </form>
+    <div id="items"></div>
+    <div class="cart-view" hidden>
+      <div class="cart-content">
+        <p role="status">Загружаем корзину…</p>
+      </div>
+      <a class="cart-direct">Открыть на сайте iBig</a>
+    </div>
+    </div>
+  </dialog>
+  <script type="module" src="/controls.js"></script>
+</body>
+</html>
